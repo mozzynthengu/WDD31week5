@@ -47,7 +47,7 @@ header {
 
 .main-nav {
   display: flex;
-  justify-content: right;
+  justify-content: center;
   gap: 20px;
   padding: 10px 0;
   border-top: 2px solid #473144;
@@ -199,3 +199,4 @@ footer {
 .read-more:hover {
   text-decoration: underline;
 }
+
